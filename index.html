@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="assets/css/classes.css">
+    <link rel="stylesheet" href="assets/css/elements.css">
+    <link rel="stylesheet" href="assets/css/menu.css">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,900;1,900&family=Open+Sans:ital,wdth,wght@0,75..100,300..800;1,75..100,300..800&display=swap" rel="stylesheet">
+</head>
+<body >
+    
+    <input id="close-menu"  class='close-menu 'type="checkbox" role="button" aria-label="Close Menu">
+    <label class="close-menu-label" for="close-menu" title="Close Menu"></label>
+
+    <aside class="menu white-bg">
+        <div class="main-content menu-content">
+            <h1 onclick="getElementById('close-menu').checked = false;"><a href="#intro">LOGO</a></h1>
+            <nav>
+                <ul onclick="getElementById('close-menu').checked = false;">
+                    <li><a href="#top3">intro</a></li>
+                    <li><a href="#grid-one">top 3</a></li>
+                    <li><a href="#gallery">gallery</a></li>
+                    <li><a href="#grid-two">work</a></li>
+                    <li><a href="#pricing">pricing</a></li>
+                    <li><a href="#contact">contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </aside>
+
+    <div class="menu-spacing"></div>
+
+    <section id="intro" class="intro section main-bg">
+        <div class="main-content intro-content">
+            <div class="intro-text-content">
+                <h2>January brings us firefox 85</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque, distinctio inventore quas modi repudiandae laudantium dignissimos porro eligendi vel dolorum labore alias numquam est vitae fuga quo cupiditate minima dolores ab nesciunt laboriosam reprehenderit nostrum. Commodi veniam tempora impedit quidem.</p>
+            </div>
+        
+            <div class="intro-img"><img src="media/img/img-intro.svg" alt="Logo de HTML CSS E JS"></div>
+        </div>
+    </section>
+    <section id='top3' class="section white-bg">
+        <div class="main-content top3-content">
+            <h2>TOP 3 JOBS</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Mollitia ullam sequi quia maxime laborum totam. Deleniti sit explicabo quibusdam voluptatibus voluptates, suscipit iste, hic quam temporibus ut eaque quos nisi!</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit, soluta aliquid? Asperiores, placeat praesentium? Officia doloremque nemo itaque beatae in!</p>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Corrupti quam dolorem ducimus quos odit amet accusantium doloribus libero cupiditate, modi similique eaque molestias eum aliquid consequatur. Quae voluptate porro dicta?</p>
+        </div>
+    </section>
+
+    <section id="grid-one" class="grid-one section main-bg">
+        <div class=" main-content grid-one-content">
+            <h2> TOP 3 JOBS </h2>
+            <p class="subtitle-header-grid">Uma breve descrição.</p>
+            <div class="grid">
+                <article>
+                    <h3>Job</h3>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Natus reiciendis vitae eligendi tenetur, tempore necessitatibus, delectus atque ex obcaecati nulla perspiciatis itaque eius maxime amet ab aliquid, excepturi veritatis adipisci?</p>
+                </article>
+                <article>
+                    <h3>Job</h3>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Natus reiciendis vitae eligendi tenetur, tempore necessitatibus, delectus atque ex obcaecati nulla perspiciatis itaque eius maxime amet ab aliquid, excepturi veritatis adipisci?</p>
+                </article>
+                <article>
+                    <h3>Job</h3>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Natus reiciendis vitae eligendi tenetur, tempore necessitatibus, delectus atque ex obcaecati nulla perspiciatis itaque eius maxime amet ab aliquid, excepturi veritatis adipisci?</p>
+                </article>
+            </div>
+        </div>
+        
+    </section>
+
+    <section id="gallery" class="grid-one section white-bg">
+        <div class="main-content grid-one-content">
+            <h2>Gallery</h2>
+            <p class="subtitle-header-grid">Uma breve descrição</p>
+
+            <div class="grid">
+                <div class="gallery-img">
+                    <img src="media/img/1.jpg" alt="random image from Lorem Picsum">
+                </div>
+                <div class="gallery-img">
+                    <img src="media/img/2.jpg" alt="random image from Lorem Picsum">
+                </div>
+                <div class="gallery-img">
+                    <img src="media/img/3.jpg" alt="random image from Lorem Picsum">
+                </div>
+                <div class="gallery-img">
+                    <img src="media/img/4.jpg" alt="random image from Lorem Picsum">
+                </div>
+                <div class="gallery-img">
+                    <img src="media/img/5.jpg" alt="random image from Lorem Picsum">
+                </div>
+                <div class="gallery-img">
+                    <img src="media/img/6.jpg" alt="random image from Lorem Picsum">
+                </div>
+                
+                
+            </div>
+        </div>
+    </section>
+
+    <section id="grid-two" class="grid-one section main-bg">
+        <div class=" main-content grid-one-content">
+            <h2> RECENT JOBS </h2>
+            <p class="subtitle-header-grid">Uma breve descrição.</p>
+            <div class="grid">
+                <article>
+                    <h3>Job</h3>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Natus reiciendis vitae eligendi tenetur, tempore necessitatibus, delectus atque ex obcaecati nulla perspiciatis itaque eius maxime amet ab aliquid, excepturi veritatis adipisci?</p>
+                </article>
+                <article>
+                    <h3>Job</h3>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Natus reiciendis vitae eligendi tenetur, tempore necessitatibus, delectus atque ex obcaecati nulla perspiciatis itaque eius maxime amet ab aliquid, excepturi veritatis adipisci?</p>
+                </article>
+                <article>
+                    <h3>Job</h3>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Natus reiciendis vitae eligendi tenetur, tempore necessitatibus, delectus atque ex obcaecati nulla perspiciatis itaque eius maxime amet ab aliquid, excepturi veritatis adipisci?</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id='pricing' class="section white-bg">
+        <div class="main-content top3-content">
+            <h2>TOP 3 JOBS</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Mollitia ullam sequi quia maxime laborum totam. Deleniti sit explicabo quibusdam voluptatibus voluptates, suscipit iste, hic quam temporibus ut eaque quos nisi!</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit, soluta aliquid? Asperiores, placeat praesentium? Officia doloremque nemo itaque beatae in!</p>
+            
+            <table>
+                <caption>
+                    Pricing Table
+                </caption>
+                <div class="responsive-table">
+                    <thead>
+                        <tr>
+                            <th>Title 1</th>
+                            <th>Title 2</th>
+                            <th>Title 3</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>content1</td>
+                            <td>content2</td>
+                            <td>content3</td>
+                        </tr>
+                        <tr>
+                            <td>content1</td>
+                            <td>content2</td>
+                            <td>content3</td>
+                        </tr>
+                        <tr>
+                            <td>content1</td>
+                            <td>content2</td>
+                            <td>content3</td>
+                        </tr>
+                    </tbody>
+
+                    <tfoot>
+                        <tr>
+                            <td></td>
+                            <td></td>
+                            <td>Testando</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="intro" class="intro section main-bg">
+        <div class="main-content intro-content">
+            <div class="intro-text-content">
+                <h2>Contact Us</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. </p>
+            </div>
+        
+            <div class="intro-img"><img src="media/img/contact.svg" alt="Logo de HTML CSS E JS"></div>
+        </div>
+
+        <div id="contact" class="contact-form">
+            <fieldset class="form-grid">
+                <legend>Contact Me</legend>
+                <div class="form-group">
+                    <label for="first-name"> First Name </label>
+                    <input type="text" name="first-name" id="first-name" placeholder="Your name">
+                </div>
+                <div class="form-group">
+                    <label for="last-name"> Last Name </label>
+                    <input type="text" name="last-name" id="last-name" placeholder="Your last name">
+                </div>
+                <div class="form-group">
+                    <label for="email"> Email </label>
+                    <input type="email" name="email" id="email" placeholder="Email">
+                </div>
+                <div class="form-group full-width">
+                    <label for="message"> Mensagem </label>
+                    <textarea name="message" id="message" cols="30" rows="10" placeholder="Text Something"></textarea>
+                </div>
+                <div class="form-group full-width">
+                    <button type="submit"> Send Message</button>
+                </div>
+            </fieldset>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p><a href="https://instagram.com/davimuniiz_/" >Feito com <span class="heart">❤</span> por Davi Muniz</a></p>
+    </footer>
+
+    <a class='back-to-top' href="#intro">🢁</a>
+</body>
+</html>
